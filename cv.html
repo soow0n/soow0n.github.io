@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Soowon Son — CV</title>
+<meta name="description" content="Curriculum Vitae of Soowon Son — Ph.D. student at KAIST AI." />
+<style>
+  :root{
+    --bg:#ffffff;--fg:#1f2328;--muted:#586069;--line:#e6e8eb;
+    --accent:#4f46e5;--accent-soft:#eef0fe;--chip:#f3f4f6;--max:820px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--fg);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+
+  nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.85);
+    backdrop-filter:saturate(160%) blur(8px);border-bottom:1px solid var(--line);}
+  nav .wrap{display:flex;gap:26px;align-items:center;height:56px}
+  nav a{color:var(--fg);font-weight:600;font-size:15px}
+  nav a.active{color:var(--accent)}
+  nav a:hover{color:var(--accent);text-decoration:none}
+
+  header.cvhead{padding:44px 0 6px;display:flex;justify-content:space-between;
+    align-items:flex-end;gap:18px;flex-wrap:wrap}
+  header.cvhead h1{margin:0;font-size:32px;letter-spacing:-.01em}
+  .contact{color:var(--muted);font-size:15px;margin-top:8px}
+  .contact a{font-weight:600}
+  .updated{color:var(--muted);font-size:13px;margin-top:4px}
+  .dl{display:inline-flex;align-items:center;gap:7px;padding:8px 15px;border-radius:999px;
+    border:1px solid var(--line);font-size:14px;font-weight:600;color:var(--fg);background:#fff;white-space:nowrap}
+  .dl:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-soft);text-decoration:none}
+  .dl svg{width:16px;height:16px}
+
+  section{padding-top:6px}
+  h2{font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--accent);margin:0 0 14px;padding-bottom:7px;border-bottom:2px solid var(--accent-soft)}
+  hr{border:none;border-top:1px solid var(--line);margin:34px 0}
+
+  .lead{margin:0 0 10px}
+  ul.tight{margin:6px 0 0;padding-left:20px}
+  ul.tight li{margin:3px 0}
+
+  .entry{margin-bottom:16px}
+  .entry .top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .entry .inst{font-weight:700;font-size:16px}
+  .entry .where{color:var(--muted);font-size:14px;white-space:nowrap}
+  .entry .role{font-size:15px}
+  .entry .meta{color:var(--muted);font-size:14px}
+
+  .legend{color:var(--muted);font-size:13.5px;margin:-4px 0 16px}
+  .pub{margin-bottom:15px}
+  .pub .ttl{font-weight:700;font-size:15.5px;line-height:1.4}
+  .pub .ttl .tag{color:var(--muted);font-weight:700;margin-right:4px}
+  .pub .auth{font-size:14px;margin:2px 0 1px}
+  .pub .auth .me{font-weight:700}
+  .pub .venue{font-size:13.5px;font-style:italic;color:var(--muted)}
+  .pub .links{display:inline-flex;gap:7px;margin-left:6px;vertical-align:middle}
+  .pub .links a{font-size:12px;font-weight:600;border:1px solid var(--line);
+    padding:1px 7px;border-radius:5px;color:var(--fg)}
+  .pub .links a:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
+
+  .award{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:4px 0}
+  .award .yr{color:var(--muted);font-size:14px;white-space:nowrap}
+
+  footer{color:var(--muted);font-size:14px;padding:30px 0 60px;text-align:center}
+
+  @media (max-width:640px){
+    header.cvhead h1{font-size:26px}
+    .entry .where{white-space:normal}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="index.html">Home</a>
+    <a href="cv.html" class="active">CV</a>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <header class="cvhead">
+    <div>
+      <h1>Soowon Son</h1>
+      <div class="contact">
+        <a href="mailto:soowon.son@kaist.ac.kr">soowon.son@kaist.ac.kr</a> ·
+        <a href="https://scholar.google.com/citations?user=Eo87mRsAAAAJ" target="_blank" rel="noopener">Google Scholar</a> ·
+        <a href="https://www.linkedin.com/in/soow0n/" target="_blank" rel="noopener">LinkedIn</a> ·
+        <a href="https://github.com/soow0n" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://soow0n.github.io" target="_blank" rel="noopener">Homepage</a>
+      </div>
+      <div class="updated">Last updated: May 2026</div>
+    </div>
+    <a class="dl" href="CV.pdf" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>
+      Download PDF
+    </a>
+  </header>
+
+  <section id="education">
+    <h2>Education</h2>
+
+    <div class="entry">
+      <div class="top">
+        <div class="inst">Korea Advanced Institute of Science and Technology (KAIST)</div>
+        <div class="where">Seoul, Korea · Mar 2025 – Present</div>
+      </div>
+      <div class="role">Ph.D. in Artificial Intelligence</div>
+      <div class="meta">Advisor: <a href="https://cvlab.kaist.ac.kr/members/faculty" target="_blank" rel="noopener">Seungryong Kim</a></div>
+    </div>
+
+    <div class="entry">
+      <div class="top">
+        <div class="inst">Korea University</div>
+        <div class="where">Seoul, Korea · Aug 2024 – Feb 2025</div>
+      </div>
+      <div class="role">M.S. in Computer Science and Engineering</div>
+      <div class="meta">Advisor: Seungryong Kim — degree incomplete; transferred to KAIST with advisor.</div>
+    </div>
+
+    <div class="entry">
+      <div class="top">
+        <div class="inst">Korea University</div>
+        <div class="where">Seoul, Korea · Mar 2019 – Aug 2024</div>
+      </div>
+      <div class="role">B.S. in Computer Science and Engineering</div>
+      <div class="meta">GPA: 4.0 / 4.5</div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="entry">
+      <div class="top">
+        <div class="inst">Kakao Corp.</div>
+        <div class="where">Mar 2026 – May 2026</div>
+      </div>
+      <div class="role">Token compression in video VLM</div>
+    </div>
+  </section>
+
+  <section id="publications">
+    <h2>Publications</h2>
+    <p class="legend">
+      <strong>C</strong>: Conference, <strong>P</strong>: Preprint, <strong>*</strong>: Equal Contribution, <strong>&dagger;</strong>: Corresponding Author
+    </p>
+
+    <div class="pub">
+      <div class="ttl"><span class="tag">[P2]</span>TrackCraft3R: Repurposing Video Diffusion Transformers for Dense 3D Tracking
+        <span class="links">
+          <a href="https://arxiv.org/pdf/2605.12587" target="_blank" rel="noopener">PDF</a>
+          <a href="https://cvlab-kaist.github.io/TrackCraft3r/" target="_blank" rel="noopener">Project</a>
+          <a href="https://github.com/cvlab-kaist/TrackCraft3r" target="_blank" rel="noopener">Code</a>
+        </span>
+      </div>
+      <div class="auth">Jisu Nam, Jahyeok Koo, <span class="me">Soowon Son</span>, Jaewoo Jung, Honggyu An, Junhwa Hur&dagger;, Seungryong Kim&dagger;</div>
+      <div class="venue">In submission</div>
+    </div>
+
+    <div class="pub">
+      <div class="ttl"><span class="tag">[P1]</span>Probing and Leveraging Video Diffusion Transformer Features for Robust Point Tracking
+        <span class="links">
+          <a href="https://arxiv.org/pdf/2512.20606" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/abs/2512.20606" target="_blank" rel="noopener">arXiv</a>
+          <a href="https://cvlab-kaist.github.io/DiTracker/" target="_blank" rel="noopener">Project</a>
+          <a href="https://github.com/cvlab-kaist/DiTracker" target="_blank" rel="noopener">Code</a>
+        </span>
+      </div>
+      <div class="auth"><span class="me">Soowon Son</span>, Honggyu An, Jisu Nam, Hyunah Ko, Chaehyun Kim, Dahyun Chung, Jung Yi, Siyoon Jin, Junhwa Hur&dagger;, Seungryong Kim&dagger;</div>
+      <div class="venue">In submission</div>
+    </div>
+
+    <div class="pub">
+      <div class="ttl"><span class="tag">[C4]</span>TETO: Tracking Events with Teacher Observation for Motion Estimation and Frame Interpolation
+        <span class="links">
+          <a href="https://arxiv.org/pdf/2603.23487" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/abs/2603.23487" target="_blank" rel="noopener">arXiv</a>
+          <a href="https://cvlab-kaist.github.io/TETO/" target="_blank" rel="noopener">Project</a>
+          <a href="https://github.com/cvlab-kaist/TETO" target="_blank" rel="noopener">Code</a>
+        </span>
+      </div>
+      <div class="auth">Jini Yang*, Eunbeen Hong*, <span class="me">Soowon Son</span>, Hyunkoo Lee, Sunghwan Hong, Sunok Kim, Seungryong Kim&dagger;</div>
+      <div class="venue">European Conference on Computer Vision (ECCV 2026)</div>
+    </div>
+
+    <div class="pub">
+      <div class="ttl"><span class="tag">[C3]</span>Emergent Temporal Correspondences from Video Diffusion Transformers
+        <span class="links">
+          <a href="https://arxiv.org/pdf/2506.17220" target="_blank" rel="noopener">PDF</a>
+          <a href="https://cvlab-kaist.github.io/DiffTrack/" target="_blank" rel="noopener">Project</a>
+          <a href="https://github.com/cvlab-kaist/DiffTrack" target="_blank" rel="noopener">Code</a>
+        </span>
+      </div>
+      <div class="auth">Jisu Nam*, <span class="me">Soowon Son*</span>, Dahyun Chung, Jiyoung Kim, Siyoon Jin, Junhwa Hur&dagger;, Seungryong Kim&dagger;</div>
+      <div class="venue">Neural Information Processing Systems (NeurIPS 2025)</div>
+    </div>
+
+    <div class="pub">
+      <div class="ttl"><span class="tag">[C2]</span>Visual Persona: Foundation Model for Full-Body Human Customization
+        <span class="links">
+          <a href="https://arxiv.org/pdf/2503.15406" target="_blank" rel="noopener">PDF</a>
+          <a href="https://cvlab-kaist.github.io/Visual-Persona/" target="_blank" rel="noopener">Project</a>
+          <a href="https://github.com/cvlab-kaist/Visual-Persona" target="_blank" rel="noopener">Code</a>
+        </span>
+      </div>
+      <div class="auth">Jisu Nam, <span class="me">Soowon Son</span>, Zhan Xu, Jing Shi, Difan Liu, Feng Liu, Aashish Misraa, Seungryong Kim&dagger;, Yang Zhou&dagger;</div>
+      <div class="venue">Computer Vision and Pattern Recognition (CVPR 2025)</div>
+    </div>
+
+    <div class="pub">
+      <div class="ttl"><span class="tag">[C1]</span>Pose-dIVE: Pose-Diversified Augmentation with Diffusion Model for Person Re-Identification
+        <span class="links">
+          <a href="https://arxiv.org/pdf/2406.16042" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/abs/2406.16042" target="_blank" rel="noopener">arXiv</a>
+          <a href="https://cvlab-kaist.github.io/Pose-dIVE/" target="_blank" rel="noopener">Project</a>
+        </span>
+      </div>
+      <div class="auth">Inès Hyeonsu Kim*, Woojeong Jin*, <span class="me">Soowon Son</span>, Junyoung Seo, Seokju Cho, JeongYeol Baek, Byeongwon Lee, JoungBin Lee, Seungryong Kim&dagger;</div>
+      <div class="venue">Computer Vision and Pattern Recognition (CVPR 2026) Findings</div>
+    </div>
+  </section>
+
+  <section id="awards">
+    <h2>Scholarships and Awards</h2>
+    <div class="award"><span>Semester High Honors</span><span class="yr">2020 – 2023</span></div>
+  </section>
+
+  <section id="services">
+    <h2>Academic Services</h2>
+    <div class="award"><span><strong>Conference Reviewer:</strong> ICLR 2026, NeurIPS 2026</span></div>
+  </section>
+
+  <footer>
+    <p>© <span id="yr"></span> Soowon Son · <a href="CV.pdf" target="_blank" rel="noopener">Download PDF</a></p>
+  </footer>
+</div>
+
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+</body>
+</html>
