@@ -109,6 +109,7 @@
   .year{font-size:15px;font-weight:700;color:var(--muted);margin:26px 0 14px;
     letter-spacing:.04em}
   .pub{display:flex;gap:18px;padding:14px 0;border-top:1px solid var(--line)}
+  .pub.selected{background:#f1efff;border:1px solid #e4dfff;border-radius:10px;padding:14px;margin:10px -12px}
   .pub:first-of-type{border-top:none}
   .thumb{
     width:200px;flex:none;border-radius:10px;overflow:hidden;border:1px solid var(--line);
@@ -171,9 +172,9 @@
           <a href="https://cvlab.kaist.ac.kr/members/faculty" target="_blank" rel="noopener">Seungryong Kim</a>,
           and I collaborate with
           <a href="https://hurjunhwa.github.io/" target="_blank" rel="noopener">Junhwa Hur</a>
-          at Google DeepMind. I am interested in understanding the dynamics of video and in
-          efficient video representation. I am currently exploring motion-aware video
-          representations using point tracking.
+          at Google DeepMind. I am interested in improving and leveraging the geometric properties of video models.
+          Recently, I have been exploring video models for hand-object interaction (HOI)
+          generation and reconstruction, and how to bring these capabilities to robotics.
         </p>
 
         <div class="links">
@@ -204,9 +205,11 @@
   <section id="news">
     <h2>News</h2>
     <ul class="news collapsed" id="newsList">
+      <li><span class="date">Nov 2026</span><span>Our work <a href="https://cvlab-kaist.github.io/TrackCraft3r/" target="_blank" rel="noopener"><em>TrackCraft3R</em></a> has been accepted to <strong>NeurIPS 2026</strong>. 🎉</span></li>
+      <li><span class="date">Nov 2026</span><span>New preprint <a href="https://cvlab-kaist.github.io/FL4N/" target="_blank" rel="noopener"><em>FL4N</em></a> and <a href="https://cvlab-kaist.github.io/DreamX/" target="_blank" rel="noopener"><em>DreamX</em></a> are released.</span></li>
       <li><span class="date">Jun 2026</span><span>Our work <a href="https://cvlab-kaist.github.io/TETO/" target="_blank" rel="noopener"><em>TETO</em></a> has been accepted to <strong>ECCV 2026</strong>. 🎉</span></li>
-      <li><span class="date">May 2026</span><span>New preprint <a href="https://cvlab-kaist.github.io/TrackCraft3r/" target="_blank" rel="noopener"><em>TrackCraft3R</em></a> released — repurposing video diffusion transformers for dense 3D tracking.</span></li>
-      <li><span class="date">Feb 2026</span><span>Our work <a href="https://cvlab-kaist.github.io/Pose-dIVE/" target="_blank" rel="noopener"><em>Pose-dIVE</em></a> has been accepted to <strong>CVPR 2026</strong> (Findings). 🎉</span></li>
+      <li class="extra"><span class="date">May 2026</span><span>New preprint <a href="https://cvlab-kaist.github.io/TrackCraft3r/" target="_blank" rel="noopener"><em>TrackCraft3R</em></a> released — repurposing video diffusion transformers for dense 3D tracking.</span></li>
+      <li class="extra"><span class="date">Feb 2026</span><span>Our work <a href="https://cvlab-kaist.github.io/Pose-dIVE/" target="_blank" rel="noopener"><em>Pose-dIVE</em></a> has been accepted to <strong>CVPR 2026</strong> (Findings). 🎉</span></li>
       <li class="extra"><span class="date">Dec 2025</span><span>New preprint <a href="https://cvlab-kaist.github.io/DiTracker/" target="_blank" rel="noopener"><em>DiTracker</em></a> released — probing and leveraging video diffusion transformer features for robust point tracking.</span></li>
       <li class="extra"><span class="date">Sep 2025</span><span>Our work <a href="https://cvlab-kaist.github.io/DiffTrack/" target="_blank" rel="noopener"><em>Emergent Temporal Correspondences (DiffTrack)</em></a> has been accepted to <strong>NeurIPS 2025</strong>. 🎉</span></li>
       <li class="extra"><span class="date">Feb 2025</span><span>Our work <a href="https://cvlab-kaist.github.io/Visual-Persona/" target="_blank" rel="noopener"><em>Visual Persona</em></a> has been accepted to <strong>CVPR 2025</strong>. 🎉</span></li>
@@ -230,6 +233,13 @@
     <div class="exp">
       <div class="card">
         <div class="top">
+          <div class="inst"><img class="logo" src="images/lg-electronics-logo.png" alt="LG Electronics" />LG Electronics</div>
+          <div class="where">Oct 2026 – Present</div>
+        </div>
+        <div class="role">Research Intern | HOI (Hand-Object Interaction) Generation and Reconstruction</div>
+      </div>
+      <div class="card">
+        <div class="top">
           <div class="inst"><img class="logo" src="images/kakao.jpg" alt="Kakao Corp." />Kakao Corp.</div>
           <div class="where">Mar 2026 – May 2026</div>
         </div>
@@ -237,6 +247,7 @@
       </div>
     </div>
   </section>
+
 
   <!-- ===================== PUBLICATIONS ===================== -->
   <section id="publications">
@@ -248,11 +259,31 @@
     <div class="year">2026</div>
 
     <article class="pub">
+      <div class="thumb"><img src="images/fl4n-teaser.webp" alt="FL4N teaser" style="height:120px;object-fit:cover;object-position:center" /></div>
+      <div class="body">
+        <p class="title"><a href="https://cvlab-kaist.github.io/FL4N/" target="_blank" rel="noopener">FL4N: Feed-forward Latent Model for 4D Novel View Synthesis</a></p>
+        <p class="authors">Eunbeen Hong, Hyeonseo Yu, Honggyu An, Jooho Son, Hyunah Ko, <span class="me">Soowon Son</span>, Chaehyun Kim, Jahyeok Koo, Jisoo Kim, Junhwa Hur&dagger;, Seungryong Kim&dagger;</p>
+        <span class="venue muted">Preprint · In submission</span>
+        <div class="plinks"><a href="https://cvlab-kaist.github.io/FL4N/" target="_blank" rel="noopener">Project Page</a><a href="https://arxiv.org/abs/2610.35854" target="_blank" rel="noopener">arXiv</a><a href="https://github.com/cvlab-kaist/FL4N" target="_blank" rel="noopener">Code</a></div>
+      </div>
+    </article>
+
+    <article class="pub">
+      <div class="thumb"><img src="images/dreamx-teaser.jpg" alt="DreamX teaser" style="height:120px;object-fit:cover;object-position:center" /></div>
+      <div class="body">
+        <p class="title"><a href="https://cvlab-kaist.github.io/DreamX/" target="_blank" rel="noopener">DreamX: Video Diffusion Model is a Universal Latent Action Learner</a></p>
+        <p class="authors">Jisoo Kim*, Chaehyun Kim*, Junsu Kim, Jiho Park, Seongchan Kim, Eunbeen Hong, <span class="me">Soowon Son</span>, Fu-En Yang, Seungryong Kim</p>
+        <span class="venue muted">Preprint · In submission</span>
+        <div class="plinks"><a href="https://cvlab-kaist.github.io/DreamX/" target="_blank" rel="noopener">Project Page</a><a href="https://arxiv.org/abs/2611.05377" target="_blank" rel="noopener">arXiv</a></div>
+      </div>
+    </article>
+
+    <article class="pub">
       <div class="thumb vid"><video src="images/trackcraft3r.mp4" autoplay loop muted playsinline></video></div>
       <div class="body">
         <p class="title"><a href="https://cvlab-kaist.github.io/TrackCraft3r/" target="_blank" rel="noopener">TrackCraft3R: Repurposing Video Diffusion Transformers for Dense 3D Tracking</a></p>
         <p class="authors">Jisu Nam, Jahyeok Koo, <span class="me">Soowon Son</span>, Jaewoo Jung, Honggyu An, Junhwa Hur&dagger;, Seungryong Kim&dagger;</p>
-        <span class="venue muted">Preprint · In submission</span>
+        <span class="venue">NeurIPS 2026</span>
         <div class="plinks">
           <a href="https://cvlab-kaist.github.io/TrackCraft3r/" target="_blank" rel="noopener">Project Page</a>
           <a href="https://arxiv.org/pdf/2605.12587" target="_blank" rel="noopener">PDF</a>
@@ -293,7 +324,7 @@
 
     <div class="year">2025</div>
 
-    <article class="pub">
+    <article class="pub selected">
       <div class="thumb vid"><video src="images/ditracker.mp4" autoplay loop muted playsinline></video></div>
       <div class="body">
         <p class="title"><a href="https://cvlab-kaist.github.io/DiTracker/" target="_blank" rel="noopener">Probing and Leveraging Video Diffusion Transformer Features for Robust Point Tracking</a></p>
@@ -308,7 +339,7 @@
       </div>
     </article>
 
-    <article class="pub">
+    <article class="pub selected">
       <div class="thumb vid"><video src="images/difftrack.mp4" autoplay loop muted playsinline></video></div>
       <div class="body">
         <p class="title"><a href="https://cvlab-kaist.github.io/DiffTrack/" target="_blank" rel="noopener">Emergent Temporal Correspondences from Video Diffusion Transformers</a></p>
